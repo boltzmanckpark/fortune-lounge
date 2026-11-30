@@ -1,0 +1,6 @@
+screenshots/
+scripts/
+e2e-result.json
+live-e2e-result.json
+README.md
+.vercel/

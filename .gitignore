@@ -1,0 +1,36 @@
+# ── Vercel (배포 링크·토큰 포함) ───────────────────────────
+.vercel/
+.vercel.*
+
+# ── 테스트 산출물·스크린샷 ────────────────────────────────
+screenshots/
+e2e-result.json
+live-e2e-result.json
+*-result.json
+coverage/
+
+# ── 로그·임시 파일 ───────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+tmp/
+*.tmp
+*.bak
+*~
+
+# ── 환경변수·비밀키 ─────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ── OS·에디터 ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ── 의존성 ───────────────────────────────────────────────
+node_modules/
